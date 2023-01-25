@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portifolio | MATHEUS</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body onload="typeWriter(fName);">
+
+  <!-- BARRA NAVEGAÇÃO -->
+  <input id="close-menu" class="close-menu" type="checkbox" aria-label="close-menu" role="button" />
+  <label class="close-menu-label" for="close-menu" title="close menu"></label>
+  <div class="barra">
+    <div class="menu-centro">
+      <div class="barra-conteiner centralizador">
+        <div class="logo esquerda">
+          <a href="index.html"><img src="img/home.png" alt="logo" /></a>
+        </div>
+        <nav class="direita">
+          <ul onclick="getElementById('close-menu').checked=false;">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#habilidades">Skills</a></li>
+            <li><a href="#sobre-mim">Sobre mim</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <!-- BARRA NAVEGAÇÃO -->
+
+
+  <!-- TELA INICIAL -->
+  <section id="inicio">
+    <div class="altura-ajuste">
+      <div class="inicio centralizador">
+        <div class="ajustador organizador">
+          <div class="desenho">
+            <img class="desenho2" src="img/foto-perfil.jpg" alt="Minha foto" />
+          </div>
+          <div class="apresentacao">
+            <p class="descricao">
+              <span style="display: inline" class="meu-nome">Matheus Costa.</span>
+              <br />
+              Desenvolvedor Front-End
+            </p>
+            <br />
+            <div class="linkedin">
+              <a href="https://www.linkedin.com/in/matheus-costa-529906174/" target="_blank" class="link">Linkedin</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- TELA INICIAL -->
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="centralizador projetos">
+      <h2 class="project">Projetos:</h2>
+      <div class="projetos-itens">
+
+        <div class="pro" style="background-image: url('img/robotron.png');">
+          <a href="https://sou-eu-matheus.github.io/ROBOTRON-2000/">
+            <div class="breve">
+              <p>Robotron</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="pro" style="background-image: url('img/alurabooks.png');">
+          <a href="https://sou-eu-matheus.github.io/Alura-Book/">
+            <div class="breve">
+              <p>Alurabook</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="pro" style="background-image: url('img/embreve.png');">
+          <div class="breve">
+            <p>Em Breve</p>
+          </div>
+        </a>
+      </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- PROJETOS -->
+
+
+  <!-- Habilidades -->
+  <section id="habilidades">
+    <div class="centralizador">
+      <div class="habilidades-pd">
+        <h2 class="project">Skills:</h2>
+        <div class="skills-descricao">
+          <div class="conteiner-skills">
+
+            <div class="skill-box">
+              <img class="icones-habilidades" src="img/html-5.png" alt="html-icon" />
+            </div>
+
+            <div class="skill-box">
+              <img class="icones-habilidades" src="img/css-3.png" alt="css-icon" />
+            </div>
+
+            <div class="skill-box">
+              <img class="icones-habilidades" src="img/sass.png" alt="sass-icon" />
+            </div>
+
+            <div class="skill-box">
+              <img class="icones-habilidades" src="img/java-script.png" alt="javascript-icon" />
+            </div>
+
+            <div class="skill-box">
+              <img class="icones-habilidades" src="img/typescript.png" alt="typescript-icon" />
+            </div>
+
+            <div class="skill-box skill9 git-skill">
+              <img class="icones-habilidades" src="img/acessibilidade.svg" alt="acessibilidade-icon" />
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Habilidades -->
+
+  <!-- SOBRE MIM -->
+  <div class="sobre__mim" id="sobre-mim">
+
+    <img src="img/sobremim.png" alt="desenvolvedor trabalhando" class="imagem__capa__sobre-mim">
+
+    <div class="sobre__mim__escrita">
+      <h1 class="sobre__mim-titulo">Sobre Mim</h1>
+      <p class="sobre__mim-texto">Me chamo Matheus, tenho 22 anos e estou cursando o (5°) período em ciências da
+        computação. Já cursei ciências contábeis, mas não me identifiquei com o conteúdo. Anteriormente trabalhava em
+        uma
+        empresa de telemarketing com foco em suporte técnico referente a internet, TV e fone residencial. Estou a
+        procura
+        de um estágio na área de desenvolvimento web e busco futuramente ser um desenvolvedor fullstack, tenho
+        conhecimentos em HTML, CSS e no momento estou aprendendo JS e Python.</p>
+    </div>
+  </div>
+  <!-- SOBRE MIM -->
+
+
+  <!-- CONTATO -->
+  <div class="redes-sociais" id="contato">
+
+    <h2 class="botoes__redes-texto">Acesse minhas redes:</h2>
+
+    <div class="botoes__redes-sociais">
+
+      <a href="https://github.com/SOU-EU-MATHEUS" class="botoes__link-redes-sociais"><img src="img/Logo Github.png"
+          alt="link Github">GitHub</a>
+      <a href="https://www.linkedin.com/in/matheus-c-529906174/" class="botoes__link-redes-sociais"><img
+          src="img/Logo linkedin.png" alt="link linkedin">Linkedin</a>
+      <a href="https://www.twitch.tv/matheusmcostaa" class="botoes__link-redes-sociais"><img src="img/Logo Twitch.png"
+          alt="link Twitch">Twitch</a>
+    </div>
+  </div>
+  <!-- CONTATO -->
+
+
+  <!-- JAVASCRIPT -->
+  <script src="js/maquina_escrever.js"></script>
+
+</body>
+
+</html>
